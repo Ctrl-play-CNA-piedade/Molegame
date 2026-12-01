@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mole Game</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <h1>Mole Game</h1>
+  <p>Score: <span id="score">0</span></p>
+  <p>Best: <span id="best">0</span></p>
+  <p>Time: <span id="time">30.0</span></p>
+
+  <div id="controls">
+    <button id="start" type="button">Start Game</button>
+    <button id="pause" type="button" disabled>Pause</button>
+    <button id="restart" type="button" disabled>Restart</button>
+  </div>
+
+  <div id="game-over" hidden>
+    <h2>Game Over</h2>
+    <p>Final score: <strong id="final-score">0</strong></p>
+  </div>
+
+  <div id="game">
+    <button class="hole" type="button" aria-label="Hole 1"></button>
+    <button class="hole" type="button" aria-label="Hole 2"></button>
+    <button class="hole" type="button" aria-label="Hole 3"></button>
+    <button class="hole" type="button" aria-label="Hole 4"></button>
+    <button class="hole" type="button" aria-label="Hole 5"></button>
+    <button class="hole" type="button" aria-label="Hole 6"></button>
+    <button class="hole" type="button" aria-label="Hole 7"></button>
+    <button class="hole" type="button" aria-label="Hole 8"></button>
+    <button class="hole" type="button" aria-label="Hole 9"></button>
+  </div>
+</body>
+</html>
